@@ -1,0 +1,14 @@
+{
+  "name": "personality-quiz-demo",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.19.0",
+    "openai": "^4.0.0"
+  }
+}
